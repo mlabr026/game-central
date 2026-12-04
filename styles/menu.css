@@ -1,0 +1,11 @@
+/*
+ Name: Mark Labranche
+ Date: November 30, 2026
+ File: menu.css
+ Description: Game Central menu.css stylesheet
+*/
+nav { background: #0f172a; }
+nav ul { list-style: none; padding: 0; margin: 0 auto; max-width: 87.5rem; width: 92%; display: flex; flex-wrap: wrap; justify-content: center; }
+nav a { display: block; padding: .95rem 1.25rem; font-size: 1.05rem; color: white; text-decoration: none; }
+nav a:hover, nav a:focus, nav a[aria-current="page"] { background: #1d4ed8; }
+@media (min-width: 48em) { nav ul { justify-content: flex-start; } }

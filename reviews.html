@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--
+    Author: Mark Labranche
+    Date: December 2, 2026
+    Description: Game Central Reviews page featuring
+    game ratings, pros, cons and recommendations.
+-->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Reviews | Game Central</title>
+
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/menu.css">
+    <link rel="stylesheet" href="styles/pages.css">
+</head>
+
+<body>
+    <header>
+        <a class="brand" href="index.html">Game Central</a>
+        <p>The ultimate destination for gaming.</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="games.html">Games</a></li>
+            <li><a href="guides.html">Guides</a></li>
+            <li><a href="reviews.html" aria-current="page">Reviews</a></li>
+            <li><a href="news.html">News</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+
+    <main class="reviews-page">
+
+        <section class="page-intro">
+            <h1>Game Reviews</h1>
+
+            <p>
+                Discover the strengths and weaknesses of popular
+                video games through ratings, detailed reviews
+                and recommendations. Find out which games
+                deserve a place in your collection.
+            </p>
+        </section>
+
+        <section>
+            <h2>Featured Review</h2>
+
+            <article class="featured-review">
+
+                <img src="images/zelda.jpg"
+                     alt="The Legend of Zelda: Tears of the Kingdom">
+
+                <div class="review-body">
+
+                    <div class="review-heading">
+                        <div>
+                            <p class="review-label">Featured Review</p>
+
+                            <h3>
+                                The Legend of Zelda:
+                                Tears of the Kingdom
+                            </h3>
+
+                            <p>Action-adventure | Nintendo Switch</p>
+                        </div>
+
+                        <div class="review-score">
+                            <strong>9.5</strong>
+                            <span>Out of 10</span>
+                        </div>
+                    </div>
+
+                    <p>
+                        Tears of the Kingdom delivers an imaginative
+                        open-world adventure that encourages
+                        creativity, exploration and experimentation.
+                        Its expanded world and unique abilities
+                        provide players with countless ways to
+                        approach challenges.
+                    </p>
+
+                    <h4>Rating Breakdown</h4>
+
+                    <div class="rating-breakdown">
+
+                        <div class="rating-item">
+                            <div class="rating-label">
+                                <label for="zelda-gameplay">Gameplay</label>
+                                <span>9.8/10</span>
+                            </div>
+
+                            <meter id="zelda-gameplay"
+                                   min="0" max="10" value="9.8">
+                                9.8 out of 10
+                            </meter>
+                        </div>
+
+                        <div class="rating-item">
+                            <div class="rating-label">
+                                <label for="zelda-graphics">Graphics</label>
+                                <span>9.0/10</span>
+                            </div>
+
+                            <meter id="zelda-graphics"
+                                   min="0" max="10" value="9">
+                                9 out of 10
+                            </meter>
+                        </div>
+
+                        <div class="rating-item">
+                            <div class="rating-label">
+                                <label for="zelda-story">Story</label>
+                                <span>9.0/10</span>
+                            </div>
+
+                            <meter id="zelda-story"
+                                   min="0" max="10" value="9">
+                                9 out of 10
+                            </meter>
+                        </div>
+
+                        <div class="rating-item">
+                            <div class="rating-label">
+                                <label for="zelda-replay">Replayability</label>
+                                <span>10/10</span>
+                            </div>
+
+                            <meter id="zelda-replay"
+                                   min="0" max="10" value="10">
+                                10 out of 10
+                            </meter>
+                        </div>
+
+                    </div>
+
+                    <div class="pros-cons">
+
+                        <div class="pros">
+                            <h4>Pros</h4>
+
+                            <ul>
+                                <li>Creative combat and building mechanics</li>
+                                <li>Expansive open-world exploration</li>
+                                <li>Excellent freedom of gameplay</li>
+                                <li>High replayability</li>
+                            </ul>
+                        </div>
+
+                        <div class="cons">
+                            <h4>Cons</h4>
+
+                            <ul>
+                                <li>Weapon durability can be frustrating</li>
+                                <li>Some repetitive activities</li>
+                                <li>Occasional performance limitations on Switch</li>
+                            </ul>
+                        </div>
+
+                    </div>
+
+                    <div class="review-verdict">
+                        <h4>Final Verdict</h4>
+
+                        <p>
+                            An excellent choice for players who enjoy
+                            exploration, creative problem-solving
+                            and open-world adventures.
+                        </p>
+
+                        <a class="button" href="guides.html#zelda-guide">
+                            Explore Zelda Guide
+                        </a>
+                    </div>
+
+                </div>
+            </article>
+        </section>
+
+        <section>
+            <h2>More Game Reviews</h2>
+
+            <div class="cards review-cards">
+
+                <article class="card">
+                    <img src="images/forza.jpg"
+                         alt="Forza Horizon 5 racing gameplay">
+
+                    <div class="card-body">
+
+                        <div class="review-heading">
+                            <h3>Forza Horizon 5</h3>
+
+                            <div class="small-score">9.0/10</div>
+                        </div>
+
+                        <p class="review-label">Racing</p>
+
+                        <p>
+                            A visually impressive racing experience
+                            with an extensive vehicle collection
+                            and a beautiful open world.
+                        </p>
+
+                        <div class="review-points">
+                            <h4>Pros</h4>
+                            <ul>
+                                <li>Excellent driving mechanics</li>
+                                <li>Large selection of vehicles</li>
+                                <li>Beautiful environments</li>
+                            </ul>
+
+                            <h4>Cons</h4>
+                            <ul>
+                                <li>Some repetitive race events</li>
+                                <li>Limited story depth</li>
+                            </ul>
+                        </div>
+
+                        <p class="card-verdict">
+                            <strong>Verdict:</strong>
+                            Recommended for racing enthusiasts.
+                        </p>
+
+                        <a href="guides.html#forza-guide">
+                            Explore Racing Guide
+                        </a>
+
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="images/minecraft.jpg"
+                         alt="Minecraft sandbox gameplay">
+
+                    <div class="card-body">
+
+                        <div class="review-heading">
+                            <h3>Minecraft</h3>
+
+                            <div class="small-score">9.2/10</div>
+                        </div>
+
+                        <p class="review-label">Sandbox</p>
+
+                        <p>
+                            A creative sandbox experience that
+                            gives players the freedom to build,
+                            explore and survive in unique worlds.
+                        </p>
+
+                        <div class="review-points">
+                            <h4>Pros</h4>
+                            <ul>
+                                <li>Nearly unlimited creativity</li>
+                                <li>Enjoyable multiplayer experiences</li>
+                                <li>Excellent replayability</li>
+                            </ul>
+
+                            <h4>Cons</h4>
+                            <ul>
+                                <li>Limited traditional storyline</li>
+                                <li>Can be confusing for beginners</li>
+                            </ul>
+                        </div>
+
+                        <p class="card-verdict">
+                            <strong>Verdict:</strong>
+                            Ideal for creative and adventurous players.
+                        </p>
+
+                        <a href="guides.html#minecraft-guide">
+                            Explore Survival Guide
+                        </a>
+
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="images/eldenring.jpg"
+                         alt="Elden Ring fantasy gameplay">
+
+                    <div class="card-body">
+
+                        <div class="review-heading">
+                            <h3>Elden Ring</h3>
+
+                            <div class="small-score">9.5/10</div>
+                        </div>
+
+                        <p class="review-label">Action RPG</p>
+
+                        <p>
+                            A challenging fantasy adventure
+                            featuring rewarding exploration,
+                            memorable boss battles and
+                            extensive character customization.
+                        </p>
+
+                        <div class="review-points">
+                            <h4>Pros</h4>
+                            <ul>
+                                <li>Rewarding combat system</li>
+                                <li>Detailed open world</li>
+                                <li>Extensive character builds</li>
+                            </ul>
+
+                            <h4>Cons</h4>
+                            <ul>
+                                <li>Steep learning curve</li>
+                                <li>Limited quest guidance</li>
+                            </ul>
+                        </div>
+
+                        <p class="card-verdict">
+                            <strong>Verdict:</strong>
+                            Recommended for players seeking a challenge.
+                        </p>
+
+                        <a href="guides.html#eldenring-guide">
+                            Explore Combat Guide
+                        </a>
+
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="images/cyberpunk.jpg"
+                         alt="Cyberpunk 2077 gameplay">
+
+                    <div class="card-body">
+
+                        <div class="review-heading">
+                            <h3>Cyberpunk 2077</h3>
+
+                            <div class="small-score">8.8/10</div>
+                        </div>
+
+                        <p class="review-label">Action RPG</p>
+
+                        <p>
+                            An immersive futuristic adventure
+                            featuring engaging characters,
+                            customizable gameplay and
+                            a detailed urban environment.
+                        </p>
+
+                        <div class="review-points">
+                            <h4>Pros</h4>
+                            <ul>
+                                <li>Engaging story and characters</li>
+                                <li>Immersive futuristic setting</li>
+                                <li>Flexible character customization</li>
+                            </ul>
+
+                            <h4>Cons</h4>
+                            <ul>
+                                <li>Demanding hardware requirements on PC</li>
+                                <li>Some repetitive side activities</li>
+                            </ul>
+                        </div>
+
+                        <p class="card-verdict">
+                            <strong>Verdict:</strong>
+                            Great for fans of futuristic role-playing games.
+                        </p>
+
+                        <a href="games.html">
+                            Explore Game Collection
+                        </a>
+
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="images/mario.jpg"
+                         alt="Super Mario Odyssey gameplay">
+
+                    <div class="card-body">
+
+                        <div class="review-heading">
+                            <h3>Super Mario Odyssey</h3>
+
+                            <div class="small-score">9.3/10</div>
+                        </div>
+
+                        <p class="review-label">Platformer</p>
+
+                        <p>
+                            A colorful platforming adventure
+                            featuring imaginative kingdoms,
+                            creative movement mechanics
+                            and enjoyable exploration.
+                        </p>
+
+                        <div class="review-points">
+                            <h4>Pros</h4>
+                            <ul>
+                                <li>Creative level design</li>
+                                <li>Responsive movement controls</li>
+                                <li>Enjoyable exploration</li>
+                            </ul>
+
+                            <h4>Cons</h4>
+                            <ul>
+                                <li>Some repetitive collectibles</li>
+                                <li>Relatively short main story</li>
+                            </ul>
+                        </div>
+
+                        <p class="card-verdict">
+                            <strong>Verdict:</strong>
+                            An excellent platformer for all ages.
+                        </p>
+
+                        <a href="guides.html#mario-guide">
+                            Explore Exploration Guide
+                        </a>
+
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="rating-system">
+            <h2>How I Rate Games</h2>
+
+            <p>
+                Game Central uses a ten-point rating system
+                to evaluate the overall gaming experience.
+            </p>
+
+            <p>
+                The following ratings are sample editorial
+                assessments and do not represent official
+                critic or community scores.
+            </p>
+
+            <ul>
+                <li>
+                    <strong>Gameplay:</strong>
+                    Controls, mechanics and overall enjoyment.
+                </li>
+
+                <li>
+                    <strong>Graphics:</strong>
+                    Visual presentation and artistic design.
+                </li>
+
+                <li>
+                    <strong>Story:</strong>
+                    Narrative, characters and world-building.
+                </li>
+
+                <li>
+                    <strong>Replayability:</strong>
+                    Long-term enjoyment and reasons to return.
+                </li>
+            </ul>
+
+            <h3>Rating Scale</h3>
+
+            <div class="table-container">
+                <table class="game-table">
+                    <caption>Game Central review rating scale</caption>
+
+                    <thead>
+                        <tr>
+                            <th scope="col">Score</th>
+                            <th scope="col">Classification</th>
+                            <th scope="col">Recommendation</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <th scope="row">9.0 - 10.0</th>
+                            <td>Outstanding</td>
+                            <td>Highly recommended</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">8.0 - 8.9</th>
+                            <td>Great</td>
+                            <td>Recommended</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">7.0 - 7.9</th>
+                            <td>Good</td>
+                            <td>Worth considering</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">6.0 - 6.9</th>
+                            <td>Average</td>
+                            <td>Depends on your preferences</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">0 - 5.9</th>
+                            <td>Below Average</td>
+                            <td>Consider other options</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+        <a class="back-home" href="index.html">&larr; Back to Home</a>
+
+    </main>
+
+    <footer>
+       <p>
+    <a href="index.html">Home</a> |
+    <a href="about.html">About</a> |
+    <a href="about.html#feedback">Feedback</a>
+</p>
+
+        <p>&copy; 2026 Game Central</p>
+    </footer>
+
+</body>
+</html>
